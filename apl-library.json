@@ -1,20 +1,20 @@
 {
-  "name": "py_iam_expand",
-  "package": "py-iam-expand",
-  "version": "1.0.0",
-  "title": "مكتبة py_iam_expand — مكتبة py_iam_expand للغة APL للغة APL",
-  "description": "مكتبة py_iam_expand للغة APL. كلمات عربية للغة APL تلف حزمة py_iam_expand.",
-  "entry": "py_iam_expand_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "py-iam-expand"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "py_iam_expand"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-py_iam_expand"
+ "name": "py_iam_expand",
+ "package": "py-iam-expand",
+ "version": "1.0.0",
+ "title": "مكتبة py_iam_expand للغة APL",
+ "description": "مكتبة py_iam_expand للغة APL. كلمات عربية للغة APL تلف حزمة py_iam_expand.",
+ "entry": "py_iam_expand_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "py-iam-expand"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "py_iam_expand"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-py_iam_expand"
 }
